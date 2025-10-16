@@ -1,0 +1,39 @@
+# requirements.txt
+
+# Core libraries
+openai
+flask
+requests
+python-dotenv
+
+# Code packaging
+pyinstaller
+
+# Multi-agent tools
+langchain
+crewai
+
+# For searching/documentation agents
+blackboxai
+bs4
+selenium
+
+# Optional: Local LLMs / Local Models (if needed later)
+llama-cpp-python
+auto-gptq
+
+# Development tools
+watchdog
+jupyter
+ipykernel
+
+# UI rendering (if using web frontend)
+streamlit
+dash
+
+# Visualization (for diagrams/debugging)
+matplotlib
+networkx
+
+# Install Gemini SDK (if available)
+# pip install -i https://gemini.google.com/pypi gemini

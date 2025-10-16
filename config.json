@@ -1,0 +1,41 @@
+{
+  "system_name": "MAC11 Dynamic Agent System",
+  "log_level": "INFO",
+  "api_keys": {
+    "gemini": "YOUR_GEMINI_API_KEY",
+    "google_maps": "YOUR_GOOGLE_MAPS_API_KEY"
+  },
+  "agent_configurations": {
+    "Project Manager": {
+      "module_name": "agent_pm",
+      "class_name": "ProjectManager",
+      "description": "Manages project tasks and workflow"
+    },
+    "UI Designer": {
+      "module_name": "agent_ui",
+      "class_name": "UIDesigner",
+      "description": "Designs user interface components"
+    },
+    "Developer": {
+      "module_name": "agent_dev",
+      "class_name": "DevAgent",
+      "description": "Writes code based on UI and data models"
+    },
+    "API Integrator": {
+      "module_name": "agent_api",
+      "class_name": "ApiIntegrator",
+      "description": "Integrates external APIs"
+    }
+  },
+  "workflow_definitions": {
+    "software_development": {
+      "description": "Complete software development workflow",
+      "steps": [
+        {"agent": "Project Manager", "method": "handle_project"},
+        {"agent": "UI Designer", "method": "create_ui"},
+        {"agent": "Developer", "method": "write_code"},
+        {"agent": "API Integrator", "method": "integrate_apis"}
+      ]
+    }
+  }
+}
